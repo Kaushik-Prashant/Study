@@ -628,9 +628,9 @@ function sqlTopicMeta(day) {
 // ---------------------------------------------------------------------------
 
 const CATEGORIES = {
-  azure: { name: 'Azure Certifications', color: 'azure' },
+  azure: { name: 'Azure', color: 'azure' },
   angular: { name: 'Angular', color: 'angular' },
-  dotnet: { name: '.NET', color: 'net' },
+  dotnet: { name: '.NET / C#', color: 'net' },
   dsa: { name: 'DSA', color: 'dsa' },
   sql: { name: 'SQL', color: 'sql' },
   docker: { name: 'Docker', color: 'docker' },
