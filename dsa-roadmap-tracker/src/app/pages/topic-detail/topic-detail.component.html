@@ -35,7 +35,7 @@
             <input type="checkbox" [checked]="isChecked(item.id)" (change)="toggle(item.id)" />
             <span class="item-text" [class.item-done]="isChecked(item.id)">
               {{ item.title }}
-              <span class="item-meta">Day {{ item.day }} &middot; {{ item.minutes }}m</span>
+              <span class="item-meta">{{ item.minutes }} min</span>
             </span>
           </label>
         </li>
