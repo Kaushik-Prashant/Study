@@ -134,7 +134,7 @@
       "azure/azure-app-platform"
     ],
     "azure/azure-devops-operations": [
-      "azure/azure-identity-integration"
+      "azure/azure-service-bus"
     ],
     "agentic/dotnet-ai-development": [
       "azure/azure-devops-operations"
@@ -578,16 +578,6 @@
         "https://learn.microsoft.com/en-us/azure/"
       ]
     },
-    "azure/azure-identity-integration": {
-      "questions": [
-        "Explain the core concepts of Azure Identity & Integration.",
-        "How would you apply Azure Identity & Integration in a production application?",
-        "What are the key security, reliability or performance trade-offs?"
-      ],
-      "resources": [
-        "https://learn.microsoft.com/en-us/azure/"
-      ]
-    },
     "azure/azure-devops-operations": {
       "questions": [
         "Explain the core concepts of Azure DevOps & Operations.",
@@ -626,6 +616,16 @@
       ],
       "resources": [
         "https://angular.dev/"
+      ]
+    },
+    "azure/azure-service-bus": {
+      "questions": [
+        "How does Peek-Lock differ from Receive-and-Delete?",
+        "How would you implement retries, dead-letter handling and idempotency in a .NET consumer?",
+        "When would you choose a queue versus a topic with subscriptions?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/azure/service-bus-messaging/"
       ]
     }
   },
@@ -4128,9 +4128,9 @@
       "week": 9,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Event Grid and Event Hubs — event-driven integration patterns",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Azure Service Bus fundamentals — namespaces, queues, topics and subscriptions",
       "minutes": 75,
       "order": 292
     },
@@ -4188,9 +4188,9 @@
       "week": 9,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure Cache for Redis — caching, expiry and resilience",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": ".NET setup — Azure.Messaging.ServiceBus, namespace connection and sender client",
       "minutes": 75,
       "order": 297
     },
@@ -4248,9 +4248,9 @@
       "week": 9,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure AI Search — indexes, vector search and hybrid retrieval",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Producer implementation — send messages, application properties, correlation IDs and scheduled delivery",
       "minutes": 75,
       "order": 302
     },
@@ -4308,9 +4308,9 @@
       "week": 9,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure OpenAI — model deployment, endpoint security and quotas",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Message batching and throughput — ServiceBusMessageBatch, size limits and efficient publishing",
       "minutes": 75,
       "order": 307
     },
@@ -4368,9 +4368,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure Monitor — metrics, logs, alerts and workbooks",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Consumer implementation — ServiceBusProcessor, message handlers and concurrent processing",
       "minutes": 75,
       "order": 312
     },
@@ -4428,9 +4428,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Application Insights — distributed tracing and dependency maps",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Peek-lock settlement — Complete, Abandon, Defer, lock renewal and message redelivery",
       "minutes": 75,
       "order": 317
     },
@@ -4488,9 +4488,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Log Analytics and KQL — query telemetry and investigate incidents",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Reliability patterns — transient retries, exponential backoff, max delivery count and dead-letter queues",
       "minutes": 75,
       "order": 322
     },
@@ -4548,9 +4548,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure Networking — VNets, subnets, NSGs and private endpoints",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Topics and subscriptions — filters, rules, competing consumers and pub/sub fan-out",
       "minutes": 75,
       "order": 327
     },
@@ -4608,9 +4608,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Private Link, DNS and secure PaaS connectivity",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Advanced messaging — sessions, ordering, duplicate detection and idempotent consumers",
       "minutes": 75,
       "order": 332
     },
@@ -4668,9 +4668,9 @@
       "week": 10,
       "categoryId": "azure",
       "categoryName": "Azure Certifications",
-      "topicId": "azure-identity-integration",
-      "topicName": "Azure Identity & Integration",
-      "title": "Azure Front Door and Application Gateway — routing and WAF",
+      "topicId": "azure-service-bus",
+      "topicName": "Azure Service Bus with .NET",
+      "title": "Production security and operations — Managed Identity, RBAC, monitoring, metrics and DLQ replay",
       "minutes": 75,
       "order": 337
     },
