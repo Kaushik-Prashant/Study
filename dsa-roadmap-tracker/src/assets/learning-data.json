@@ -1,11 +1,11 @@
 {
   "categories": {
     "azure": {
-      "name": "Azure Certifications",
+      "name": "Azure",
       "color": "azure"
     },
     "dotnet": {
-      "name": ".NET",
+      "name": ".NET / C#",
       "color": "net"
     },
     "dsa": {
