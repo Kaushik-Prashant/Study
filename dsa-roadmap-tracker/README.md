@@ -1,6 +1,6 @@
 # 100-Day Learning Command Center
 
-Angular app tracking a 100-day study plan (DSA in C#, Python, SQL, AZ-900, AI-200,
+Angular app tracking a 100-day study plan (DSA in C#, Angular, SQL, AZ-900, AI-200,
 Agentic AI & MCP, and .NET/Docker/Kubernetes/DevOps deep-dive topics). Progress is
 saved in the browser's `localStorage`, so it stays on the device you check items on.
 
@@ -16,7 +16,7 @@ Un-checking a task never moves the current day backward.
 
 - **Dashboard** (`/`) — overall %, Current Study Day's tasks, streak, hours, certification progress, weekly chart, next milestone.
 - **Roadmap** (`/roadmap`) — the 100 days grouped into 17 weeks, each week with an objective/outcome/practice/interview-prep/revision summary. The current day is marked "CURRENT", already-finished days "COMPLETED".
-- **Topic Library** (`/topics`) — the same content grouped by subject instead of by day (Azure, Agentic AI & MCP, Python, .NET, DSA, SQL, Docker, Kubernetes, DevOps).
+- **Topic Library** (`/topics`) — the same content grouped by subject instead of by day (Azure, Agentic AI & MCP, Angular, .NET, DSA, SQL, Docker, Kubernetes, DevOps).
 - **Topic Detail** (`/topics/:categoryId/:topicId`) — checklist, prerequisites, practice items, interview questions, resources, notes, Mark Complete.
 - **Revision** (`/revision`) — built-in DSA revision checkpoints, topics due for a 7-day refresh, completed topics, and interview questions to revisit.
 - **Milestones** (`/milestones`) — auto-computed from topic completion (nothing to update by hand).
