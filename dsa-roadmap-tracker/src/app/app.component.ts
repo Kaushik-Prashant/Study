@@ -22,7 +22,6 @@ interface SearchResult {
 export class AppComponent {
   readonly navItems = [
     { path: '/', label: 'Learning Topics', icon: '📚' },
-    { path: '/revision', label: 'Revision', icon: '🔄' },
     { path: '/milestones', label: 'Milestones', icon: '🏁' },
   ];
 
