@@ -1,10 +1,10 @@
 <div class="shell">
   <aside class="sidebar" [class.open]="sidebarOpen()">
     <div class="sidebar-brand">
-      <span class="brand-mark">{{ data.totalDays }}</span>
+      <span class="brand-mark">📚</span>
       <div class="brand-text">
-        <strong>Learning Command Center</strong>
-        <small>{{ data.totalDays }}-day plan</small>
+        <strong>Learning Hub</strong>
+        <small>Learn at your own pace</small>
       </div>
     </div>
     <nav class="sidebar-nav">
@@ -29,10 +29,9 @@
       <button class="icon-btn menu-btn" (click)="toggleSidebar()" aria-label="Toggle menu">☰</button>
       <button class="search-trigger" (click)="openSearch()">
         <span>🔍</span>
-        <span class="search-trigger-label">Search topics, weeks...</span>
+        <span class="search-trigger-label">Search topics...</span>
         <kbd>Ctrl K</kbd>
       </button>
-      <a routerLink="/roadmap" class="today-btn">Day {{ progress.currentDay() }} / {{ data.totalDays }}</a>
     </header>
 
     <main class="page">
@@ -46,7 +45,7 @@
     <input
       class="search-input"
       type="text"
-      placeholder="Search topics, weeks, certifications..."
+      placeholder="Search subjects and topics..."
       [ngModel]="query()"
       (ngModelChange)="query.set($event)"
       autofocus
