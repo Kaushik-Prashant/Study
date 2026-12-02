@@ -21,9 +21,9 @@ interface SearchResult {
 })
 export class AppComponent {
   readonly navItems = [
-    { path: '/', label: 'Learning Topics', icon: '\\u{1F4DA}' },
-    { path: '/revision', label: 'Revision', icon: '\\u{1F504}' },
-    { path: '/milestones', label: 'Milestones', icon: '\\u{1F3C1}' },
+    { path: '/', label: 'Learning Topics', icon: '📚' },
+    { path: '/revision', label: 'Revision', icon: '🔄' },
+    { path: '/milestones', label: 'Milestones', icon: '🏁' },
   ];
 
   sidebarOpen = signal(false);
