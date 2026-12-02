@@ -54,7 +54,7 @@ export class DataService {
     const subjectOrder: Record<string, number> = {
       azure: 0,
       dsa: 1,
-      python: 2,
+      dotnet: 2,
       sql: 3,
       dotnet: 4,
       docker: 4,
@@ -94,7 +94,8 @@ export class DataService {
     const categoryOrder: CategoryId[] = [
       'azure',
       'agentic',
-      'python',
+      'dotnet',
+      'angular',
       'dotnet',
       'dsa',
       'sql',
