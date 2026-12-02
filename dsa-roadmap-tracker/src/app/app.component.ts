@@ -6,7 +6,7 @@ import { DataService } from './core/data.service';
 import { ProgressService } from './core/progress.service';
 
 interface SearchResult {
-  kind: 'topic' | 'week';
+  kind: 'topic';
   label: string;
   sublabel: string;
   link: unknown[];
@@ -21,11 +21,9 @@ interface SearchResult {
 })
 export class AppComponent {
   readonly navItems = [
-    { path: '/', label: 'Dashboard', icon: '⌂' },
-    { path: '/roadmap', label: 'Roadmap', icon: '\u{1F5D3}' },
-    { path: '/topics', label: 'Topic Library', icon: '\u{1F4DA}' },
-    { path: '/revision', label: 'Revision', icon: '\u{1F504}' },
-    { path: '/milestones', label: 'Milestones', icon: '\u{1F3C1}' },
+    { path: '/', label: 'Learning Topics', icon: '\\u{1F4DA}' },
+    { path: '/revision', label: 'Revision', icon: '\\u{1F504}' },
+    { path: '/milestones', label: 'Milestones', icon: '\\u{1F3C1}' },
   ];
 
   sidebarOpen = signal(false);
@@ -49,13 +47,6 @@ export class AppComponent {
           });
         }
         if (out.length >= 12) return out;
-      }
-    }
-
-    for (const w of this.data.weeks) {
-      const hay = `week ${w.week}`;
-      if (hay.includes(q)) {
-        out.push({ kind: 'week', label: `Week ${w.week}`, sublabel: `Day ${w.days[0].day}-${w.days[w.days.length - 1].day}`, link: ['/roadmap'] });
       }
     }
 
