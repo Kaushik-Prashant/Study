@@ -4,10 +4,6 @@
       "name": "Azure Certifications",
       "color": "azure"
     },
-    "python": {
-      "name": "Python",
-      "color": "python"
-    },
     "dotnet": {
       "name": ".NET",
       "color": "net"
@@ -35,6 +31,10 @@
     "agentic": {
       "name": "Agentic AI & MCP",
       "color": "agentic"
+    },
+    "angular": {
+      "name": "Angular",
+      "color": "angular"
     }
   },
   "prerequisites": {
@@ -117,6 +117,33 @@
       "agentic/production-ai",
       "agentic/rag",
       "agentic/multi-agent"
+    ],
+    "dotnet/aspnet-core-advanced": [
+      "dotnet/advanced-csharp"
+    ],
+    "dotnet/data-performance": [
+      "dotnet/aspnet-core-advanced"
+    ],
+    "dotnet/testing-architecture": [
+      "dotnet/data-performance"
+    ],
+    "azure/azure-app-platform": [
+      "dotnet/testing-architecture"
+    ],
+    "azure/azure-identity-integration": [
+      "azure/azure-app-platform"
+    ],
+    "azure/azure-devops-operations": [
+      "azure/azure-identity-integration"
+    ],
+    "agentic/dotnet-ai-development": [
+      "azure/azure-devops-operations"
+    ],
+    "agentic/agents-mcp-production": [
+      "agentic/dotnet-ai-development"
+    ],
+    "angular/angular-essentials": [
+      "agentic/agents-mcp-production"
     ]
   },
   "topicExtras": {
@@ -360,16 +387,6 @@
         "https://learn.microsoft.com/en-us/azure/devops/"
       ]
     },
-    "python/udemy-course": {
-      "questions": [
-        "What is the difference between a list and a tuple in Python?",
-        "How does Python handle function arguments — by value or by reference?",
-        "What are Python decorators and when would you use one?"
-      ],
-      "resources": [
-        "https://docs.python.org/3/tutorial/"
-      ]
-    },
     "sql/core": {
       "questions": [
         "What is the difference between INNER JOIN and LEFT JOIN?",
@@ -510,6 +527,106 @@
       "resources": [
         "https://modelcontextprotocol.io/"
       ]
+    },
+    "dotnet/advanced-csharp": {
+      "questions": [
+        "Explain the core concepts of Advanced C#.",
+        "How would you apply Advanced C# in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/dotnet/"
+      ]
+    },
+    "dotnet/aspnet-core-advanced": {
+      "questions": [
+        "Explain the core concepts of ASP.NET Core Advanced.",
+        "How would you apply ASP.NET Core Advanced in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/dotnet/"
+      ]
+    },
+    "dotnet/data-performance": {
+      "questions": [
+        "Explain the core concepts of .NET Data & Performance.",
+        "How would you apply .NET Data & Performance in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/dotnet/"
+      ]
+    },
+    "dotnet/testing-architecture": {
+      "questions": [
+        "Explain the core concepts of .NET Testing & Architecture.",
+        "How would you apply .NET Testing & Architecture in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/dotnet/"
+      ]
+    },
+    "azure/azure-app-platform": {
+      "questions": [
+        "Explain the core concepts of Azure Application Platform.",
+        "How would you apply Azure Application Platform in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/azure/"
+      ]
+    },
+    "azure/azure-identity-integration": {
+      "questions": [
+        "Explain the core concepts of Azure Identity & Integration.",
+        "How would you apply Azure Identity & Integration in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/azure/"
+      ]
+    },
+    "azure/azure-devops-operations": {
+      "questions": [
+        "Explain the core concepts of Azure DevOps & Operations.",
+        "How would you apply Azure DevOps & Operations in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/azure/"
+      ]
+    },
+    "agentic/dotnet-ai-development": {
+      "questions": [
+        "Explain the core concepts of .NET AI Development.",
+        "How would you apply .NET AI Development in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/semantic-kernel/"
+      ]
+    },
+    "agentic/agents-mcp-production": {
+      "questions": [
+        "Explain the core concepts of Agents, MCP & Production AI.",
+        "How would you apply Agents, MCP & Production AI in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://learn.microsoft.com/en-us/semantic-kernel/"
+      ]
+    },
+    "angular/angular-essentials": {
+      "questions": [
+        "Explain the core concepts of Angular Essentials.",
+        "How would you apply Angular Essentials in a production application?",
+        "What are the key security, reliability or performance trade-offs?"
+      ],
+      "resources": [
+        "https://angular.dev/"
+      ]
     }
   },
   "items": [
@@ -538,15 +655,15 @@
       "order": 2
     },
     {
-      "id": "python-udemy-course-d1",
+      "id": "dotnet-advanced-csharp-d1",
       "day": 1,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 1",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Modern C# — records, init, required members and pattern matching",
+      "minutes": 75,
       "order": 3
     },
     {
@@ -610,15 +727,15 @@
       "order": 8
     },
     {
-      "id": "python-udemy-course-d2",
+      "id": "dotnet-advanced-csharp-d2",
       "day": 2,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 2",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Nullable reference types and null-safety design",
+      "minutes": 75,
       "order": 9
     },
     {
@@ -682,15 +799,15 @@
       "order": 14
     },
     {
-      "id": "python-udemy-course-d3",
+      "id": "dotnet-advanced-csharp-d3",
       "day": 3,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 3",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Generics, constraints, covariance and contravariance",
+      "minutes": 75,
       "order": 15
     },
     {
@@ -754,15 +871,15 @@
       "order": 20
     },
     {
-      "id": "python-udemy-course-d4",
+      "id": "dotnet-advanced-csharp-d4",
       "day": 4,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 4",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Delegates, events, Func, Action and custom event patterns",
+      "minutes": 75,
       "order": 21
     },
     {
@@ -826,15 +943,15 @@
       "order": 26
     },
     {
-      "id": "python-udemy-course-d5",
+      "id": "dotnet-advanced-csharp-d5",
       "day": 5,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 5",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "LINQ execution, deferred queries and expression trees",
+      "minutes": 75,
       "order": 27
     },
     {
@@ -898,15 +1015,15 @@
       "order": 32
     },
     {
-      "id": "python-udemy-course-d6",
+      "id": "dotnet-advanced-csharp-d6",
       "day": 6,
       "week": 1,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 6",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Advanced LINQ — GroupBy, joins, projections and performance",
+      "minutes": 75,
       "order": 33
     },
     {
@@ -970,15 +1087,15 @@
       "order": 38
     },
     {
-      "id": "python-udemy-course-d7",
+      "id": "dotnet-advanced-csharp-d7",
       "day": 7,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 7",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Async/await internals, Task, ValueTask and cancellation tokens",
+      "minutes": 75,
       "order": 39
     },
     {
@@ -1042,15 +1159,15 @@
       "order": 44
     },
     {
-      "id": "python-udemy-course-d8",
+      "id": "dotnet-advanced-csharp-d8",
       "day": 8,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 8",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Concurrency — Task.WhenAll, SemaphoreSlim and thread-safety",
+      "minutes": 75,
       "order": 45
     },
     {
@@ -1114,15 +1231,15 @@
       "order": 50
     },
     {
-      "id": "python-udemy-course-d9",
+      "id": "dotnet-advanced-csharp-d9",
       "day": 9,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 9",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "Exception design, global exception middleware and ProblemDetails",
+      "minutes": 75,
       "order": 51
     },
     {
@@ -1186,15 +1303,15 @@
       "order": 56
     },
     {
-      "id": "python-udemy-course-d10",
+      "id": "dotnet-advanced-csharp-d10",
       "day": 10,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 10",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "advanced-csharp",
+      "topicName": "Advanced C#",
+      "title": "ASP.NET Core middleware pipeline and custom middleware",
+      "minutes": 75,
       "order": 57
     },
     {
@@ -1258,15 +1375,15 @@
       "order": 62
     },
     {
-      "id": "python-udemy-course-d11",
+      "id": "dotnet-aspnet-core-advanced-d11",
       "day": 11,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 11",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "Minimal APIs vs Controllers — endpoint filters and route groups",
+      "minutes": 75,
       "order": 63
     },
     {
@@ -1330,15 +1447,15 @@
       "order": 68
     },
     {
-      "id": "python-udemy-course-d12",
+      "id": "dotnet-aspnet-core-advanced-d12",
       "day": 12,
       "week": 2,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 12",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "API versioning, OpenAPI contracts and backward compatibility",
+      "minutes": 75,
       "order": 69
     },
     {
@@ -1402,15 +1519,15 @@
       "order": 74
     },
     {
-      "id": "python-udemy-course-d13",
+      "id": "dotnet-aspnet-core-advanced-d13",
       "day": 13,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 13",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "Validation with FluentValidation and consistent API responses",
+      "minutes": 75,
       "order": 75
     },
     {
@@ -1474,15 +1591,15 @@
       "order": 80
     },
     {
-      "id": "python-udemy-course-d14",
+      "id": "dotnet-aspnet-core-advanced-d14",
       "day": 14,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 14",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "Authentication vs authorization, claims and policy-based access",
+      "minutes": 75,
       "order": 81
     },
     {
@@ -1546,15 +1663,15 @@
       "order": 86
     },
     {
-      "id": "python-udemy-course-d15",
+      "id": "dotnet-aspnet-core-advanced-d15",
       "day": 15,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 15",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "JWT refresh tokens, secure cookies and token lifecycle",
+      "minutes": 75,
       "order": 87
     },
     {
@@ -1618,15 +1735,15 @@
       "order": 92
     },
     {
-      "id": "python-udemy-course-d16",
+      "id": "dotnet-aspnet-core-advanced-d16",
       "day": 16,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 16",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "Dependency Injection scopes, factory registrations and keyed services",
+      "minutes": 75,
       "order": 93
     },
     {
@@ -1690,15 +1807,15 @@
       "order": 98
     },
     {
-      "id": "python-udemy-course-d17",
+      "id": "dotnet-aspnet-core-advanced-d17",
       "day": 17,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 17",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "EF Core query translation, compiled queries and projection patterns",
+      "minutes": 75,
       "order": 99
     },
     {
@@ -1762,15 +1879,15 @@
       "order": 104
     },
     {
-      "id": "python-udemy-course-d18",
+      "id": "dotnet-aspnet-core-advanced-d18",
       "day": 18,
       "week": 3,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 18",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "EF Core concurrency tokens, transactions and retry strategies",
+      "minutes": 75,
       "order": 105
     },
     {
@@ -1834,15 +1951,15 @@
       "order": 110
     },
     {
-      "id": "python-udemy-course-d19",
+      "id": "dotnet-aspnet-core-advanced-d19",
       "day": 19,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 19",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "SQL performance from .NET — indexes, query plans and N+1",
+      "minutes": 75,
       "order": 111
     },
     {
@@ -1906,15 +2023,15 @@
       "order": 116
     },
     {
-      "id": "python-udemy-course-d20",
+      "id": "dotnet-aspnet-core-advanced-d20",
       "day": 20,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 20",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "aspnet-core-advanced",
+      "topicName": "ASP.NET Core Advanced",
+      "title": "BackgroundService, hosted services and graceful shutdown",
+      "minutes": 75,
       "order": 117
     },
     {
@@ -1978,15 +2095,15 @@
       "order": 122
     },
     {
-      "id": "python-udemy-course-d21",
+      "id": "dotnet-data-performance-d21",
       "day": 21,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 21",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Hangfire or Quartz scheduling and reliable background jobs",
+      "minutes": 75,
       "order": 123
     },
     {
@@ -2050,15 +2167,15 @@
       "order": 128
     },
     {
-      "id": "python-udemy-course-d22",
+      "id": "dotnet-data-performance-d22",
       "day": 22,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Udemy Python Course — Section 22",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Distributed caching with Redis and cache invalidation",
+      "minutes": 75,
       "order": 129
     },
     {
@@ -2122,15 +2239,15 @@
       "order": 134
     },
     {
-      "id": "python-udemy-course-d23",
+      "id": "dotnet-data-performance-d23",
       "day": 23,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "udemy-course",
-      "topicName": "Udemy Python Course",
-      "title": "Python course — full revision & wrap-up",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Rate limiting, throttling and request resiliency",
+      "minutes": 75,
       "order": 135
     },
     {
@@ -2194,15 +2311,15 @@
       "order": 140
     },
     {
-      "id": "python-practice-d24",
+      "id": "dotnet-data-performance-d24",
       "day": 24,
       "week": 4,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 1",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "HttpClientFactory, typed clients and Polly resilience policies",
+      "minutes": 75,
       "order": 141
     },
     {
@@ -2266,15 +2383,15 @@
       "order": 146
     },
     {
-      "id": "python-practice-d25",
+      "id": "dotnet-data-performance-d25",
       "day": 25,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 2",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Health checks, readiness/liveness and dependency checks",
+      "minutes": 75,
       "order": 147
     },
     {
@@ -2338,15 +2455,15 @@
       "order": 152
     },
     {
-      "id": "python-practice-d26",
+      "id": "dotnet-data-performance-d26",
       "day": 26,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 3",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Structured logging with Serilog and correlation IDs",
+      "minutes": 75,
       "order": 153
     },
     {
@@ -2410,15 +2527,15 @@
       "order": 158
     },
     {
-      "id": "python-practice-d27",
+      "id": "dotnet-data-performance-d27",
       "day": 27,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 4",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "OpenTelemetry tracing, metrics and distributed diagnostics",
+      "minutes": 75,
       "order": 159
     },
     {
@@ -2482,15 +2599,15 @@
       "order": 164
     },
     {
-      "id": "python-practice-d28",
+      "id": "dotnet-data-performance-d28",
       "day": 28,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 5",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Unit testing with xUnit, Moq and test fixtures",
+      "minutes": 75,
       "order": 165
     },
     {
@@ -2554,15 +2671,15 @@
       "order": 170
     },
     {
-      "id": "python-practice-d29",
+      "id": "dotnet-data-performance-d29",
       "day": 29,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 6",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Integration testing with WebApplicationFactory and Testcontainers",
+      "minutes": 75,
       "order": 171
     },
     {
@@ -2626,15 +2743,15 @@
       "order": 176
     },
     {
-      "id": "python-practice-d30",
+      "id": "dotnet-data-performance-d30",
       "day": 30,
       "week": 5,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 7",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "data-performance",
+      "topicName": ".NET Data & Performance",
+      "title": "Architecture testing, clean architecture boundaries and modularity",
+      "minutes": 75,
       "order": 177
     },
     {
@@ -2698,15 +2815,15 @@
       "order": 182
     },
     {
-      "id": "python-practice-d31",
+      "id": "dotnet-testing-architecture-d31",
       "day": 31,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 8",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Design patterns in real APIs — Strategy, Decorator and Factory",
+      "minutes": 75,
       "order": 183
     },
     {
@@ -2770,15 +2887,15 @@
       "order": 188
     },
     {
-      "id": "python-practice-d32",
+      "id": "dotnet-testing-architecture-d32",
       "day": 32,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 9",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Performance profiling, memory allocation and GC fundamentals",
+      "minutes": 75,
       "order": 189
     },
     {
@@ -2842,15 +2959,15 @@
       "order": 194
     },
     {
-      "id": "python-practice-d33",
+      "id": "dotnet-testing-architecture-d33",
       "day": 33,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 10",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Security hardening — secrets, OWASP API risks and input validation",
+      "minutes": 75,
       "order": 195
     },
     {
@@ -2914,15 +3031,15 @@
       "order": 200
     },
     {
-      "id": "python-practice-d34",
+      "id": "dotnet-testing-architecture-d34",
       "day": 34,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 11",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "File streaming, large uploads and download performance",
+      "minutes": 75,
       "order": 201
     },
     {
@@ -2986,15 +3103,15 @@
       "order": 206
     },
     {
-      "id": "python-practice-d35",
+      "id": "dotnet-testing-architecture-d35",
       "day": 35,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 12",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "SignalR real-time messaging and scale-out concepts",
+      "minutes": 75,
       "order": 207
     },
     {
@@ -3058,15 +3175,15 @@
       "order": 212
     },
     {
-      "id": "python-practice-d36",
+      "id": "dotnet-testing-architecture-d36",
       "day": 36,
       "week": 6,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 13",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "API pagination, filtering, sorting and consistent response contracts",
+      "minutes": 75,
       "order": 213
     },
     {
@@ -3130,15 +3247,15 @@
       "order": 218
     },
     {
-      "id": "python-practice-d37",
+      "id": "dotnet-testing-architecture-d37",
       "day": 37,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 14",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Feature flags, configuration providers and options validation",
+      "minutes": 75,
       "order": 219
     },
     {
@@ -3202,15 +3319,15 @@
       "order": 224
     },
     {
-      "id": "python-practice-d38",
+      "id": "dotnet-testing-architecture-d38",
       "day": 38,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 15",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Refactoring a legacy .NET service into maintainable modules",
+      "minutes": 75,
       "order": 225
     },
     {
@@ -3274,15 +3391,15 @@
       "order": 230
     },
     {
-      "id": "python-practice-d39",
+      "id": "dotnet-testing-architecture-d39",
       "day": 39,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 16",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Build a production-ready .NET API vertical slice with tests",
+      "minutes": 75,
       "order": 231
     },
     {
@@ -3346,15 +3463,15 @@
       "order": 236
     },
     {
-      "id": "python-practice-d40",
+      "id": "dotnet-testing-architecture-d40",
       "day": 40,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 17",
-      "minutes": 60,
+      "categoryId": "dotnet",
+      "categoryName": ".NET",
+      "topicId": "testing-architecture",
+      "topicName": ".NET Testing & Architecture",
+      "title": "Review .NET architecture, performance, security and interview scenarios",
+      "minutes": 75,
       "order": 237
     },
     {
@@ -3406,15 +3523,15 @@
       "order": 241
     },
     {
-      "id": "python-practice-d41",
+      "id": "azure-azure-app-platform-d41",
       "day": 41,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 18",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure App Service — deployment slots, configuration and autoscaling",
+      "minutes": 75,
       "order": 242
     },
     {
@@ -3466,15 +3583,15 @@
       "order": 246
     },
     {
-      "id": "python-practice-d42",
+      "id": "azure-azure-app-platform-d42",
       "day": 42,
       "week": 7,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 19",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure Functions — triggers, bindings, isolated worker and Durable Functions",
+      "minutes": 75,
       "order": 247
     },
     {
@@ -3526,15 +3643,15 @@
       "order": 251
     },
     {
-      "id": "python-practice-d43",
+      "id": "azure-azure-app-platform-d43",
       "day": 43,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 20",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure Container Apps — revisions, ingress and event-driven scaling",
+      "minutes": 75,
       "order": 252
     },
     {
@@ -3586,15 +3703,15 @@
       "order": 256
     },
     {
-      "id": "python-practice-d44",
+      "id": "azure-azure-app-platform-d44",
       "day": 44,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 21",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure Storage — Blob, Queue, File, lifecycle and SAS security",
+      "minutes": 75,
       "order": 257
     },
     {
@@ -3646,15 +3763,15 @@
       "order": 261
     },
     {
-      "id": "python-practice-d45",
+      "id": "azure-azure-app-platform-d45",
       "day": 45,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 22",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure SQL — connectivity, firewall, Entra authentication and backups",
+      "minutes": 75,
       "order": 262
     },
     {
@@ -3706,15 +3823,15 @@
       "order": 266
     },
     {
-      "id": "python-practice-d46",
+      "id": "azure-azure-app-platform-d46",
       "day": 46,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 23",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure Key Vault — managed identity, secrets, certificates and rotation",
+      "minutes": 75,
       "order": 267
     },
     {
@@ -3766,15 +3883,15 @@
       "order": 271
     },
     {
-      "id": "python-practice-d47",
+      "id": "azure-azure-app-platform-d47",
       "day": 47,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 24",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Microsoft Entra ID — app registrations, OAuth2 and OpenID Connect",
+      "minutes": 75,
       "order": 272
     },
     {
@@ -3826,15 +3943,15 @@
       "order": 276
     },
     {
-      "id": "python-practice-d48",
+      "id": "azure-azure-app-platform-d48",
       "day": 48,
       "week": 8,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 25",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Managed identities and RBAC — least privilege for workloads",
+      "minutes": 75,
       "order": 277
     },
     {
@@ -3886,15 +4003,15 @@
       "order": 281
     },
     {
-      "id": "python-practice-d49",
+      "id": "azure-azure-app-platform-d49",
       "day": 49,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 26",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure API Management — gateways, policies, products and subscriptions",
+      "minutes": 75,
       "order": 282
     },
     {
@@ -3946,15 +4063,15 @@
       "order": 286
     },
     {
-      "id": "python-practice-d50",
+      "id": "azure-azure-app-platform-d50",
       "day": 50,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 27",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-app-platform",
+      "topicName": "Azure Application Platform",
+      "title": "Azure Service Bus — queues, topics, retries and dead-letter queues",
+      "minutes": 75,
       "order": 287
     },
     {
@@ -4006,15 +4123,15 @@
       "order": 291
     },
     {
-      "id": "python-practice-d51",
+      "id": "azure-azure-identity-integration-d51",
       "day": 51,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 28",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Event Grid and Event Hubs — event-driven integration patterns",
+      "minutes": 75,
       "order": 292
     },
     {
@@ -4066,15 +4183,15 @@
       "order": 296
     },
     {
-      "id": "python-practice-d52",
+      "id": "azure-azure-identity-integration-d52",
       "day": 52,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 29",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure Cache for Redis — caching, expiry and resilience",
+      "minutes": 75,
       "order": 297
     },
     {
@@ -4126,15 +4243,15 @@
       "order": 301
     },
     {
-      "id": "python-practice-d53",
+      "id": "azure-azure-identity-integration-d53",
       "day": 53,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 30",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure AI Search — indexes, vector search and hybrid retrieval",
+      "minutes": 75,
       "order": 302
     },
     {
@@ -4186,15 +4303,15 @@
       "order": 306
     },
     {
-      "id": "python-practice-d54",
+      "id": "azure-azure-identity-integration-d54",
       "day": 54,
       "week": 9,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 31",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure OpenAI — model deployment, endpoint security and quotas",
+      "minutes": 75,
       "order": 307
     },
     {
@@ -4246,15 +4363,15 @@
       "order": 311
     },
     {
-      "id": "python-practice-d55",
+      "id": "azure-azure-identity-integration-d55",
       "day": 55,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 32",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure Monitor — metrics, logs, alerts and workbooks",
+      "minutes": 75,
       "order": 312
     },
     {
@@ -4306,15 +4423,15 @@
       "order": 316
     },
     {
-      "id": "python-practice-d56",
+      "id": "azure-azure-identity-integration-d56",
       "day": 56,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 33",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Application Insights — distributed tracing and dependency maps",
+      "minutes": 75,
       "order": 317
     },
     {
@@ -4366,15 +4483,15 @@
       "order": 321
     },
     {
-      "id": "python-practice-d57",
+      "id": "azure-azure-identity-integration-d57",
       "day": 57,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 34",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Log Analytics and KQL — query telemetry and investigate incidents",
+      "minutes": 75,
       "order": 322
     },
     {
@@ -4426,15 +4543,15 @@
       "order": 326
     },
     {
-      "id": "python-practice-d58",
+      "id": "azure-azure-identity-integration-d58",
       "day": 58,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 35",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure Networking — VNets, subnets, NSGs and private endpoints",
+      "minutes": 75,
       "order": 327
     },
     {
@@ -4486,15 +4603,15 @@
       "order": 331
     },
     {
-      "id": "python-practice-d59",
+      "id": "azure-azure-identity-integration-d59",
       "day": 59,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 36",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Private Link, DNS and secure PaaS connectivity",
+      "minutes": 75,
       "order": 332
     },
     {
@@ -4546,15 +4663,15 @@
       "order": 336
     },
     {
-      "id": "python-practice-d60",
+      "id": "azure-azure-identity-integration-d60",
       "day": 60,
       "week": 10,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 37",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-identity-integration",
+      "topicName": "Azure Identity & Integration",
+      "title": "Azure Front Door and Application Gateway — routing and WAF",
+      "minutes": 75,
       "order": 337
     },
     {
@@ -4606,15 +4723,15 @@
       "order": 341
     },
     {
-      "id": "python-practice-d61",
+      "id": "azure-azure-devops-operations-d61",
       "day": 61,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 38",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Azure DevOps Repos, branching and pull request policies",
+      "minutes": 75,
       "order": 342
     },
     {
@@ -4666,15 +4783,15 @@
       "order": 346
     },
     {
-      "id": "python-practice-d62",
+      "id": "azure-azure-devops-operations-d62",
       "day": 62,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 39",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Azure Pipelines YAML — build, test and deployment stages",
+      "minutes": 75,
       "order": 347
     },
     {
@@ -4726,15 +4843,15 @@
       "order": 351
     },
     {
-      "id": "python-practice-d63",
+      "id": "azure-azure-devops-operations-d63",
       "day": 63,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 40",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Service connections, variable groups and Key Vault integration",
+      "minutes": 75,
       "order": 352
     },
     {
@@ -4786,15 +4903,15 @@
       "order": 356
     },
     {
-      "id": "python-practice-d64",
+      "id": "azure-azure-devops-operations-d64",
       "day": 64,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 41",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Bicep fundamentals — parameters, modules and reusable templates",
+      "minutes": 75,
       "order": 357
     },
     {
@@ -4846,15 +4963,15 @@
       "order": 361
     },
     {
-      "id": "python-practice-d65",
+      "id": "azure-azure-devops-operations-d65",
       "day": 65,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 42",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Terraform on Azure — providers, state and modules",
+      "minutes": 75,
       "order": 362
     },
     {
@@ -4906,15 +5023,15 @@
       "order": 366
     },
     {
-      "id": "python-practice-d66",
+      "id": "azure-azure-devops-operations-d66",
       "day": 66,
       "week": 11,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 43",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Azure Container Registry — build, scan and store images",
+      "minutes": 75,
       "order": 367
     },
     {
@@ -4966,15 +5083,15 @@
       "order": 371
     },
     {
-      "id": "python-practice-d67",
+      "id": "azure-azure-devops-operations-d67",
       "day": 67,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 44",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Deploy .NET containers to Azure Container Apps or App Service",
+      "minutes": 75,
       "order": 372
     },
     {
@@ -5026,15 +5143,15 @@
       "order": 376
     },
     {
-      "id": "python-practice-d68",
+      "id": "azure-azure-devops-operations-d68",
       "day": 68,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 45",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Azure cost management — budgets, tags and right-sizing",
+      "minutes": 75,
       "order": 377
     },
     {
@@ -5086,15 +5203,15 @@
       "order": 381
     },
     {
-      "id": "python-practice-d69",
+      "id": "azure-azure-devops-operations-d69",
       "day": 69,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 46",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Azure Policy, resource locks and governance",
+      "minutes": 75,
       "order": 382
     },
     {
@@ -5146,15 +5263,15 @@
       "order": 386
     },
     {
-      "id": "python-practice-d70",
+      "id": "azure-azure-devops-operations-d70",
       "day": 70,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 47",
-      "minutes": 60,
+      "categoryId": "azure",
+      "categoryName": "Azure Certifications",
+      "topicId": "azure-devops-operations",
+      "topicName": "Azure DevOps & Operations",
+      "title": "Design a secure, monitored and cost-aware Azure .NET deployment",
+      "minutes": 75,
       "order": 387
     },
     {
@@ -5206,15 +5323,15 @@
       "order": 391
     },
     {
-      "id": "python-practice-d71",
+      "id": "agentic-dotnet-ai-development-d71",
       "day": 71,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 48",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Semantic Kernel fundamentals — kernel, plugins and dependency injection",
+      "minutes": 75,
       "order": 392
     },
     {
@@ -5266,15 +5383,15 @@
       "order": 396
     },
     {
-      "id": "python-practice-d72",
+      "id": "agentic-dotnet-ai-development-d72",
       "day": 72,
       "week": 12,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 49",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Semantic Kernel functions — native plugins and function calling",
+      "minutes": 75,
       "order": 397
     },
     {
@@ -5326,15 +5443,15 @@
       "order": 401
     },
     {
-      "id": "python-practice-d73",
+      "id": "agentic-dotnet-ai-development-d73",
       "day": 73,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 50",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Semantic Kernel planners and orchestration patterns",
+      "minutes": 75,
       "order": 402
     },
     {
@@ -5386,15 +5503,15 @@
       "order": 406
     },
     {
-      "id": "python-practice-d74",
+      "id": "agentic-dotnet-ai-development-d74",
       "day": 74,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 51",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Build a .NET copilot with Azure OpenAI and Semantic Kernel",
+      "minutes": 75,
       "order": 407
     },
     {
@@ -5446,15 +5563,15 @@
       "order": 411
     },
     {
-      "id": "python-practice-d75",
+      "id": "agentic-dotnet-ai-development-d75",
       "day": 75,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 52",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "RAG architecture — ingestion, chunking, embeddings and retrieval",
+      "minutes": 75,
       "order": 412
     },
     {
@@ -5506,15 +5623,15 @@
       "order": 416
     },
     {
-      "id": "python-practice-d76",
+      "id": "agentic-dotnet-ai-development-d76",
       "day": 76,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 53",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Azure AI Search vector and hybrid retrieval for .NET RAG",
+      "minutes": 75,
       "order": 417
     },
     {
@@ -5566,15 +5683,15 @@
       "order": 421
     },
     {
-      "id": "python-practice-d77",
+      "id": "agentic-dotnet-ai-development-d77",
       "day": 77,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 54",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "RAG evaluation — groundedness, relevance and citation quality",
+      "minutes": 75,
       "order": 422
     },
     {
@@ -5626,15 +5743,15 @@
       "order": 426
     },
     {
-      "id": "python-practice-d78",
+      "id": "agentic-dotnet-ai-development-d78",
       "day": 78,
       "week": 13,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 55",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Agent design — tools, state, planning and human approval",
+      "minutes": 75,
       "order": 427
     },
     {
@@ -5686,15 +5803,15 @@
       "order": 431
     },
     {
-      "id": "python-practice-d79",
+      "id": "agentic-dotnet-ai-development-d79",
       "day": 79,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 56",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "Build a multi-step .NET agent with tool calling and guardrails",
+      "minutes": 75,
       "order": 432
     },
     {
@@ -5746,15 +5863,15 @@
       "order": 436
     },
     {
-      "id": "python-practice-d80",
+      "id": "agentic-dotnet-ai-development-d80",
       "day": 80,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 57",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "dotnet-ai-development",
+      "topicName": ".NET AI Development",
+      "title": "MCP fundamentals — host, client, server, tools and resources",
+      "minutes": 75,
       "order": 437
     },
     {
@@ -5806,15 +5923,15 @@
       "order": 441
     },
     {
-      "id": "python-practice-d81",
+      "id": "agentic-agents-mcp-production-d81",
       "day": 81,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 58",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Build a custom .NET MCP server and expose secure tools",
+      "minutes": 75,
       "order": 442
     },
     {
@@ -5866,15 +5983,15 @@
       "order": 446
     },
     {
-      "id": "python-practice-d82",
+      "id": "agentic-agents-mcp-production-d82",
       "day": 82,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 59",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Connect an AI agent to MCP tools and external services",
+      "minutes": 75,
       "order": 447
     },
     {
@@ -5926,15 +6043,15 @@
       "order": 451
     },
     {
-      "id": "python-practice-d83",
+      "id": "agentic-agents-mcp-production-d83",
       "day": 83,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 60",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Agent memory, context management and conversation persistence",
+      "minutes": 75,
       "order": 452
     },
     {
@@ -5986,15 +6103,15 @@
       "order": 456
     },
     {
-      "id": "python-practice-d84",
+      "id": "agentic-agents-mcp-production-d84",
       "day": 84,
       "week": 14,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 61",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Multi-agent workflows — handoffs, delegation and orchestration",
+      "minutes": 75,
       "order": 457
     },
     {
@@ -6046,15 +6163,15 @@
       "order": 461
     },
     {
-      "id": "python-practice-d85",
+      "id": "agentic-agents-mcp-production-d85",
       "day": 85,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 62",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "AI security — prompt injection, data boundaries and tool permissions",
+      "minutes": 75,
       "order": 462
     },
     {
@@ -6106,15 +6223,15 @@
       "order": 466
     },
     {
-      "id": "python-practice-d86",
+      "id": "agentic-agents-mcp-production-d86",
       "day": 86,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 63",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "AI observability — tracing, token usage, latency and cost",
+      "minutes": 75,
       "order": 467
     },
     {
@@ -6166,15 +6283,15 @@
       "order": 471
     },
     {
-      "id": "python-practice-d87",
+      "id": "agentic-agents-mcp-production-d87",
       "day": 87,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 64",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Evaluate LLM outputs with test datasets and regression checks",
+      "minutes": 75,
       "order": 472
     },
     {
@@ -6226,15 +6343,15 @@
       "order": 476
     },
     {
-      "id": "python-practice-d88",
+      "id": "agentic-agents-mcp-production-d88",
       "day": 88,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 65",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Production RAG — caching, retries, rate limits and fallback models",
+      "minutes": 75,
       "order": 477
     },
     {
@@ -6286,15 +6403,15 @@
       "order": 481
     },
     {
-      "id": "python-practice-d89",
+      "id": "agentic-agents-mcp-production-d89",
       "day": 89,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 66",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Build an AI developer assistant using .NET, RAG and MCP",
+      "minutes": 75,
       "order": 482
     },
     {
@@ -6346,15 +6463,15 @@
       "order": 486
     },
     {
-      "id": "python-practice-d90",
+      "id": "agentic-agents-mcp-production-d90",
       "day": 90,
       "week": 15,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 67",
-      "minutes": 60,
+      "categoryId": "agentic",
+      "categoryName": "Agentic AI & MCP",
+      "topicId": "agents-mcp-production",
+      "topicName": "Agents, MCP & Production AI",
+      "title": "Deploy and monitor an AI-enabled .NET application on Azure",
+      "minutes": 75,
       "order": 487
     },
     {
@@ -6406,14 +6523,14 @@
       "order": 491
     },
     {
-      "id": "python-practice-d91",
+      "id": "angular-angular-essentials-d91",
       "day": 91,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 68",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Angular essentials — standalone components, routing and TypeScript",
       "minutes": 60,
       "order": 492
     },
@@ -6466,14 +6583,14 @@
       "order": 496
     },
     {
-      "id": "python-practice-d92",
+      "id": "angular-angular-essentials-d92",
       "day": 92,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 69",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Angular services, dependency injection and HttpClient",
       "minutes": 60,
       "order": 497
     },
@@ -6526,14 +6643,14 @@
       "order": 501
     },
     {
-      "id": "python-practice-d93",
+      "id": "angular-angular-essentials-d93",
       "day": 93,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 70",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Reactive Forms, validation and reusable form components",
       "minutes": 60,
       "order": 502
     },
@@ -6586,14 +6703,14 @@
       "order": 506
     },
     {
-      "id": "python-practice-d94",
+      "id": "angular-angular-essentials-d94",
       "day": 94,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 71",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "RxJS essentials — Observables, switchMap and error handling",
       "minutes": 60,
       "order": 507
     },
@@ -6646,14 +6763,14 @@
       "order": 511
     },
     {
-      "id": "python-practice-d95",
+      "id": "angular-angular-essentials-d95",
       "day": 95,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 72",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Angular Signals — signal, computed, effect and state patterns",
       "minutes": 60,
       "order": 512
     },
@@ -6706,14 +6823,14 @@
       "order": 516
     },
     {
-      "id": "python-practice-d96",
+      "id": "angular-angular-essentials-d96",
       "day": 96,
       "week": 16,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 73",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Route guards, interceptors and authentication integration",
       "minutes": 60,
       "order": 517
     },
@@ -6766,14 +6883,14 @@
       "order": 521
     },
     {
-      "id": "python-practice-d97",
+      "id": "angular-angular-essentials-d97",
       "day": 97,
       "week": 17,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 74",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Connect Angular frontend to ASP.NET Core Web API",
       "minutes": 60,
       "order": 522
     },
@@ -6826,14 +6943,14 @@
       "order": 526
     },
     {
-      "id": "python-practice-d98",
+      "id": "angular-angular-essentials-d98",
       "day": 98,
       "week": 17,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 75",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Angular component and service testing",
       "minutes": 60,
       "order": 527
     },
@@ -6886,14 +7003,14 @@
       "order": 531
     },
     {
-      "id": "python-practice-d99",
+      "id": "angular-angular-essentials-d99",
       "day": 99,
       "week": 17,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 76",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Angular performance, lazy loading and accessibility",
       "minutes": 60,
       "order": 532
     },
@@ -6946,14 +7063,14 @@
       "order": 536
     },
     {
-      "id": "python-practice-d100",
+      "id": "angular-angular-essentials-d100",
       "day": 100,
       "week": 17,
-      "categoryId": "python",
-      "categoryName": "Python",
-      "topicId": "practice",
-      "topicName": "Practice Problems",
-      "title": "Python Practice — Problem Set 77",
+      "categoryId": "angular",
+      "categoryName": "Angular",
+      "topicId": "angular-essentials",
+      "topicName": "Angular Essentials",
+      "title": "Build and deploy an Angular frontend with an Azure-hosted .NET API",
       "minutes": 60,
       "order": 537
     },
