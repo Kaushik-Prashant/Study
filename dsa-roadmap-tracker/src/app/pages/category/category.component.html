@@ -1,0 +1,40 @@
+<ng-container *ngIf="category() as cat; else notFound">
+  <div class="category-page">
+    <a routerLink="/" class="back-link">&larr; All subjects</a>
+    <header class="category-heading">
+      <div>
+        <span class="subject-badge" [ngClass]="subjectClass(cat.categoryId)">{{ cat.categoryName }}</span>
+        <h1>{{ cat.categoryName }}</h1>
+        <p class="sub">Choose a topic to open its learning checklist, resources and notes.</p>
+      </div>
+      <div class="category-summary">
+        <strong>{{ progress.categoryDoneCount(cat.topics) }}/{{ progress.categoryTotalCount(cat.topics) }}</strong>
+        <span>items completed</span>
+        <div class="progress-track"><div class="progress-fill" [style.width.%]="progress.categoryPct(cat.topics)"></div></div>
+        <small>{{ progress.categoryPct(cat.topics) }}% complete</small>
+      </div>
+    </header>
+
+    <div class="topic-cards">
+      <a class="topic-card" *ngFor="let topic of cat.topics" [routerLink]="['/topics', cat.categoryId, topic.topicId]">
+        <div class="topic-card-top">
+          <span class="topic-state" [ngClass]="'status-' + progress.topicStatus(topic)">
+            {{ progress.topicStatus(topic) === 'completed' ? '✓ Completed' : progress.topicStatus(topic) === 'in-progress' ? '◒ In progress' : '○ Not started' }}
+          </span>
+          <span class="topic-arrow">↗</span>
+        </div>
+        <h2>{{ topic.topicName }}</h2>
+        <p>{{ topic.items.length }} learning steps</p>
+        <div class="progress-track"><div class="progress-fill" [style.width.%]="progress.topicPct(topic)"></div></div>
+        <small>{{ progress.topicDoneCount(topic) }} of {{ topic.items.length }} completed</small>
+      </a>
+    </div>
+  </div>
+</ng-container>
+
+<ng-template #notFound>
+  <div class="empty-state">
+    <h2>Subject not found</h2>
+    <a routerLink="/" class="back-link">&larr; Back to all subjects</a>
+  </div>
+</ng-template>
