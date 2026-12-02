@@ -1,6 +1,6 @@
 export type CategoryId =
   | 'azure'
-  | 'python'
+  | 'angular'
   | 'dotnet'
   | 'dsa'
   | 'sql'
