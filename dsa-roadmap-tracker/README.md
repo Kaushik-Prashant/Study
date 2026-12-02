@@ -12,8 +12,8 @@ An Angular learning tracker organized by subject and topic — no 100-day schedu
 
 ## Subjects
 
-- .NET
-- Azure Certifications and Azure Service Bus
+- .NET / C#
+- Azure and Azure Service Bus
 - Angular
 - DSA
 - SQL
