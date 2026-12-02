@@ -12,7 +12,7 @@
   --warning: #d97706;
 
   --azure: #2563eb;
-  --python: #0d9488;
+  --angular: #dd0031;
   --net: #e11d48;
   --dsa: #ea580c;
   --sql: #ca8a04;
@@ -39,7 +39,7 @@
     --warning: #fbbf24;
 
     --azure: #60a5fa;
-    --python: #2dd4bf;
+    --angular: #ff6384;
     --net: #fb7185;
     --dsa: #fb923c;
     --sql: #facc15;
@@ -102,7 +102,7 @@ a {
 }
 
 .subject-azure { background: var(--azure); }
-.subject-python { background: var(--python); }
+.subject-angular { background: var(--angular); }
 .subject-dotnet { background: var(--net); }
 .subject-dsa { background: var(--dsa); }
 .subject-sql { background: var(--sql); }
