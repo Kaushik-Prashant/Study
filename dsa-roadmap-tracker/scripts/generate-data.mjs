@@ -405,10 +405,131 @@ const AGENTIC = [
   'Capstone — final polish, end-to-end test, demo walkthrough',
 ];
 
-function pythonTopic(day) {
-  if (day <= 22) return `Udemy Python Course — Section ${day}`;
-  if (day === 23) return 'Python course — full revision & wrap-up';
-  return `Python Practice — Problem Set ${day - 23}`;
+const FOCUS_DOTNET = [
+  "Modern C# — records, init, required members and pattern matching",
+  "Nullable reference types and null-safety design",
+  "Generics, constraints, covariance and contravariance",
+  "Delegates, events, Func, Action and custom event patterns",
+  "LINQ execution, deferred queries and expression trees",
+  "Advanced LINQ — GroupBy, joins, projections and performance",
+  "Async/await internals, Task, ValueTask and cancellation tokens",
+  "Concurrency — Task.WhenAll, SemaphoreSlim and thread-safety",
+  "Exception design, global exception middleware and ProblemDetails",
+  "ASP.NET Core middleware pipeline and custom middleware",
+  "Minimal APIs vs Controllers — endpoint filters and route groups",
+  "API versioning, OpenAPI contracts and backward compatibility",
+  "Validation with FluentValidation and consistent API responses",
+  "Authentication vs authorization, claims and policy-based access",
+  "JWT refresh tokens, secure cookies and token lifecycle",
+  "Dependency Injection scopes, factory registrations and keyed services",
+  "EF Core query translation, compiled queries and projection patterns",
+  "EF Core concurrency tokens, transactions and retry strategies",
+  "SQL performance from .NET — indexes, query plans and N+1",
+  "BackgroundService, hosted services and graceful shutdown",
+  "Hangfire or Quartz scheduling and reliable background jobs",
+  "Distributed caching with Redis and cache invalidation",
+  "Rate limiting, throttling and request resiliency",
+  "HttpClientFactory, typed clients and Polly resilience policies",
+  "Health checks, readiness/liveness and dependency checks",
+  "Structured logging with Serilog and correlation IDs",
+  "OpenTelemetry tracing, metrics and distributed diagnostics",
+  "Unit testing with xUnit, Moq and test fixtures",
+  "Integration testing with WebApplicationFactory and Testcontainers",
+  "Architecture testing, clean architecture boundaries and modularity",
+  "Design patterns in real APIs — Strategy, Decorator and Factory",
+  "Performance profiling, memory allocation and GC fundamentals",
+  "Security hardening — secrets, OWASP API risks and input validation",
+  "File streaming, large uploads and download performance",
+  "SignalR real-time messaging and scale-out concepts",
+  "API pagination, filtering, sorting and consistent response contracts",
+  "Feature flags, configuration providers and options validation",
+  "Refactoring a legacy .NET service into maintainable modules",
+  "Build a production-ready .NET API vertical slice with tests",
+  "Review .NET architecture, performance, security and interview scenarios"
+];
+const FOCUS_AZURE = [
+  "Azure App Service — deployment slots, configuration and autoscaling",
+  "Azure Functions — triggers, bindings, isolated worker and Durable Functions",
+  "Azure Container Apps — revisions, ingress and event-driven scaling",
+  "Azure Storage — Blob, Queue, File, lifecycle and SAS security",
+  "Azure SQL — connectivity, firewall, Entra authentication and backups",
+  "Azure Key Vault — managed identity, secrets, certificates and rotation",
+  "Microsoft Entra ID — app registrations, OAuth2 and OpenID Connect",
+  "Managed identities and RBAC — least privilege for workloads",
+  "Azure API Management — gateways, policies, products and subscriptions",
+  "Azure Service Bus — queues, topics, retries and dead-letter queues",
+  "Event Grid and Event Hubs — event-driven integration patterns",
+  "Azure Cache for Redis — caching, expiry and resilience",
+  "Azure AI Search — indexes, vector search and hybrid retrieval",
+  "Azure OpenAI — model deployment, endpoint security and quotas",
+  "Azure Monitor — metrics, logs, alerts and workbooks",
+  "Application Insights — distributed tracing and dependency maps",
+  "Log Analytics and KQL — query telemetry and investigate incidents",
+  "Azure Networking — VNets, subnets, NSGs and private endpoints",
+  "Private Link, DNS and secure PaaS connectivity",
+  "Azure Front Door and Application Gateway — routing and WAF",
+  "Azure DevOps Repos, branching and pull request policies",
+  "Azure Pipelines YAML — build, test and deployment stages",
+  "Service connections, variable groups and Key Vault integration",
+  "Bicep fundamentals — parameters, modules and reusable templates",
+  "Terraform on Azure — providers, state and modules",
+  "Azure Container Registry — build, scan and store images",
+  "Deploy .NET containers to Azure Container Apps or App Service",
+  "Azure cost management — budgets, tags and right-sizing",
+  "Azure Policy, resource locks and governance",
+  "Design a secure, monitored and cost-aware Azure .NET deployment"
+];
+const FOCUS_AI = [
+  "Semantic Kernel fundamentals — kernel, plugins and dependency injection",
+  "Semantic Kernel functions — native plugins and function calling",
+  "Semantic Kernel planners and orchestration patterns",
+  "Build a .NET copilot with Azure OpenAI and Semantic Kernel",
+  "RAG architecture — ingestion, chunking, embeddings and retrieval",
+  "Azure AI Search vector and hybrid retrieval for .NET RAG",
+  "RAG evaluation — groundedness, relevance and citation quality",
+  "Agent design — tools, state, planning and human approval",
+  "Build a multi-step .NET agent with tool calling and guardrails",
+  "MCP fundamentals — host, client, server, tools and resources",
+  "Build a custom .NET MCP server and expose secure tools",
+  "Connect an AI agent to MCP tools and external services",
+  "Agent memory, context management and conversation persistence",
+  "Multi-agent workflows — handoffs, delegation and orchestration",
+  "AI security — prompt injection, data boundaries and tool permissions",
+  "AI observability — tracing, token usage, latency and cost",
+  "Evaluate LLM outputs with test datasets and regression checks",
+  "Production RAG — caching, retries, rate limits and fallback models",
+  "Build an AI developer assistant using .NET, RAG and MCP",
+  "Deploy and monitor an AI-enabled .NET application on Azure"
+];
+const FOCUS_ANGULAR = [
+  "Angular essentials — standalone components, routing and TypeScript",
+  "Angular services, dependency injection and HttpClient",
+  "Reactive Forms, validation and reusable form components",
+  "RxJS essentials — Observables, switchMap and error handling",
+  "Angular Signals — signal, computed, effect and state patterns",
+  "Route guards, interceptors and authentication integration",
+  "Connect Angular frontend to ASP.NET Core Web API",
+  "Angular component and service testing",
+  "Angular performance, lazy loading and accessibility",
+  "Build and deploy an Angular frontend with an Azure-hosted .NET API"
+];
+const focusTopicFor = rangeLookup([
+  [1, 10, 'advanced-csharp', 'Advanced C#'],
+  [11, 20, 'aspnet-core-advanced', 'ASP.NET Core Advanced'],
+  [21, 30, 'data-performance', '.NET Data & Performance'],
+  [31, 40, 'testing-architecture', '.NET Testing & Architecture'],
+  [41, 50, 'azure-app-platform', 'Azure Application Platform'],
+  [51, 60, 'azure-identity-integration', 'Azure Identity & Integration'],
+  [61, 70, 'azure-devops-operations', 'Azure DevOps & Operations'],
+  [71, 80, 'dotnet-ai-development', '.NET AI Development'],
+  [81, 90, 'agents-mcp-production', 'Agents, MCP & Production AI'],
+  [91, 100, 'angular-essentials', 'Angular Essentials'],
+]);
+function focusItemFor(day) {
+  if (day <= 40) return { categoryId: 'dotnet', title: FOCUS_DOTNET[day - 1], minutes: 75 };
+  if (day <= 70) return { categoryId: 'azure', title: FOCUS_AZURE[day - 41], minutes: 75 };
+  if (day <= 90) return { categoryId: 'agentic', title: FOCUS_AI[day - 71], minutes: 75 };
+  return { categoryId: 'angular', title: FOCUS_ANGULAR[day - 91], minutes: 60 };
 }
 
 function sqlTopic(day) {
@@ -496,12 +617,6 @@ const azureTopicFor = rangeLookup([
   [21, 40, 'az900', 'AZ-900: Azure Fundamentals'],
 ]);
 
-function pythonTopicMeta(day) {
-  return day <= 23
-    ? { id: 'udemy-course', name: 'Udemy Python Course' }
-    : { id: 'practice', name: 'Practice Problems' };
-}
-
 function sqlTopicMeta(day) {
   return day <= SQL_CORE.length
     ? { id: 'core', name: 'Core SQL' }
@@ -514,7 +629,7 @@ function sqlTopicMeta(day) {
 
 const CATEGORIES = {
   azure: { name: 'Azure Certifications', color: 'azure' },
-  python: { name: 'Python', color: 'python' },
+  angular: { name: 'Angular', color: 'angular' },
   dotnet: { name: '.NET', color: 'net' },
   dsa: { name: 'DSA', color: 'dsa' },
   sql: { name: 'SQL', color: 'sql' },
@@ -556,6 +671,46 @@ const PREREQUISITES = {
 // A short, generic set of interview questions + one root doc link per topic.
 // Kept concise on purpose — this is a revision aid, not a textbook.
 const TOPIC_EXTRAS = {
+  'dotnet/advanced-csharp': {
+    questions: ['Explain the core concepts of Advanced C#.', 'How would you apply Advanced C# in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/dotnet/'],
+  },
+  'dotnet/aspnet-core-advanced': {
+    questions: ['Explain the core concepts of ASP.NET Core Advanced.', 'How would you apply ASP.NET Core Advanced in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/dotnet/'],
+  },
+  'dotnet/data-performance': {
+    questions: ['Explain the core concepts of .NET Data & Performance.', 'How would you apply .NET Data & Performance in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/dotnet/'],
+  },
+  'dotnet/testing-architecture': {
+    questions: ['Explain the core concepts of .NET Testing & Architecture.', 'How would you apply .NET Testing & Architecture in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/dotnet/'],
+  },
+  'azure/azure-app-platform': {
+    questions: ['Explain the core concepts of Azure Application Platform.', 'How would you apply Azure Application Platform in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/azure/'],
+  },
+  'azure/azure-identity-integration': {
+    questions: ['Explain the core concepts of Azure Identity & Integration.', 'How would you apply Azure Identity & Integration in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/azure/'],
+  },
+  'azure/azure-devops-operations': {
+    questions: ['Explain the core concepts of Azure DevOps & Operations.', 'How would you apply Azure DevOps & Operations in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/azure/'],
+  },
+  'agentic/dotnet-ai-development': {
+    questions: ['Explain the core concepts of .NET AI Development.', 'How would you apply .NET AI Development in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/semantic-kernel/'],
+  },
+  'agentic/agents-mcp-production': {
+    questions: ['Explain the core concepts of Agents, MCP & Production AI.', 'How would you apply Agents, MCP & Production AI in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://learn.microsoft.com/en-us/semantic-kernel/'],
+  },
+  'angular/angular-essentials': {
+    questions: ['Explain the core concepts of Angular Essentials.', 'How would you apply Angular Essentials in a production application?', 'What are the key security, reliability or performance trade-offs?'],
+    resources: ['https://angular.dev/'],
+  },
   'dsa/arrays': {
     questions: [
       'How do you reverse an array in-place without extra memory?',
@@ -748,14 +903,6 @@ const TOPIC_EXTRAS = {
     ],
     resources: ['https://learn.microsoft.com/en-us/azure/devops/'],
   },
-  'python/udemy-course': {
-    questions: [
-      'What is the difference between a list and a tuple in Python?',
-      'How does Python handle function arguments — by value or by reference?',
-      'What are Python decorators and when would you use one?',
-    ],
-    resources: ['https://docs.python.org/3/tutorial/'],
-  },
   'sql/core': {
     questions: [
       'What is the difference between INNER JOIN and LEFT JOIN?',
@@ -919,16 +1066,10 @@ for (let day = 1; day <= 100; day++) {
     minutes: 100,
   });
 
-  // --- Python (all 90 days) ---
-  const pyMeta = pythonTopicMeta(day);
-  addItem({
-    day,
-    categoryId: 'python',
-    topicId: pyMeta.id,
-    topicName: pyMeta.name,
-    title: pythonTopic(day),
-    minutes: 60,
-  });
+  // --- Focus lane: .NET, Azure, AI and Angular ---
+  const focus = focusItemFor(day);
+  const focusTopic = focusTopicFor(day);
+  addItem({ day, categoryId: focus.categoryId, topicId: focusTopic[2], topicName: focusTopic[3], title: focus.title, minutes: focus.minutes });
 
   // --- SQL (all 90 days) ---
   const sqlMeta = sqlTopicMeta(day);
